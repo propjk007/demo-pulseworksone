@@ -1,0 +1,9 @@
+﻿{
+  "info": {
+    "name": "Demo-PulseWorksOne-Phase0.5",
+    "_postman_id": "00000000-0000-0000-0000-000000000000",
+    "description": "Placeholder Postman collection for Phase 0.5 endpoints.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": []
+}
